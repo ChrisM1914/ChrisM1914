@@ -14,6 +14,9 @@ I am a M.S. Informatics student building skills in Python, REST APIs, Flask, and
 - SQLite
 - SOAP
 - WSDL
+- XML
+- ETL
+- MCP
 - GitHub Desktop
 
 ## Portfolio
