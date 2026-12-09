@@ -28,6 +28,8 @@ I am a M.S. Informatics student building skills in Python, REST APIs, Flask, and
 | [REST-PERSISTENT-DATA-API](https://github.com/ChrisM1914/REST-PERSISTENT-DATA-API) | Module 4: Assignment 2 -- Build a Simple Clinical Records RESTful API with Persistent Data | Python, FLask, JSON, SQLite |
 | [RESTful API Planning](https://github.com/ChrisM1914/RESTFUL-API-PLANNING/tree/main) | Module 4: Assignment 3 -- Planning a RESTful API with Fetch GET |
 | [SOAP-API-PUBLIC-FETCH](https://github.com/ChrisM1914/SOAP-API-PUBLIC-FETCH) | Module 5: Assignment -- SOAP Client API Development with Validation and Service Hosting | WSDL, SOAP, Stubs, Validation |
+| [UNIFIED-API-POS-DATA-TRANSFORMATION}(https://github.com/ChrisM1914/UNIFIED-API-POS-DATA-TRANSFORMATION) | Module 6: Assignment -- Implementation of a Multi-Serialized ETL pipeline with Transformations Directed at a Source API | JSON, REST, SOAP, XML, WSDL, ETL |
+| [MCP-Server-Planning](https://github.com/ChrisM1914/mcp-server-planning) | Module 7: Assignment -- Planning an MCP Server for a RESTful Application | JSON, REST API, CRUD, MCP |
 
 ## Links
 - [My GitHub](https://github.com/ChrisM1914)
